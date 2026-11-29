@@ -1013,5 +1013,29 @@
     "type": "announce",
     "mode": "schedule",
     "madeAt": "2026-11-28T07:55:17.626Z"
+  },
+  "slot:2026-12-06:09:30": {
+    "scheduledFor": 1796571000,
+    "key": "week:2026-12-06"
+  },
+  "week:2026-12-06": {
+    "fbPostId": "122182843778990004",
+    "scheduledFor": 1796571000,
+    "title": "This week in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-11-29T07:33:36.413Z"
+  },
+  "slot:2026-12-06:15:30": {
+    "scheduledFor": 1796592600,
+    "key": "member:lux-aesthetics-wellness:2026-12-06"
+  },
+  "member:lux-aesthetics-wellness:2026-12-06": {
+    "fbPostId": "122182843820990004",
+    "scheduledFor": 1796592600,
+    "title": "Lux Aesthetics & Wellness",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-11-29T07:33:39.320Z"
   }
 }
