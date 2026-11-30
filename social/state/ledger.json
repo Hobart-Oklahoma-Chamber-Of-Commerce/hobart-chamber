@@ -1037,5 +1037,53 @@
     "type": "member",
     "mode": "schedule",
     "madeAt": "2026-11-29T07:33:39.320Z"
+  },
+  "slot:2026-12-07:07:30": {
+    "scheduledFor": 1796650200,
+    "key": "lineup:2026-12-07"
+  },
+  "lineup:2026-12-07": {
+    "fbPostId": "122182956368990004",
+    "scheduledFor": 1796650200,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-11-30T08:31:29.461Z"
+  },
+  "slot:2026-12-07:10:30": {
+    "scheduledFor": 1796661000,
+    "key": "member:3-b-3d-printing:2026-12-07"
+  },
+  "member:3-b-3d-printing:2026-12-07": {
+    "fbPostId": "122182956416990004",
+    "scheduledFor": 1796661000,
+    "title": "3-B 3D Printing",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-11-30T08:31:31.773Z"
+  },
+  "slot:2026-12-07:14:45": {
+    "scheduledFor": 1796676300,
+    "key": "gameday:2026-12-07"
+  },
+  "gameday:2026-12-07": {
+    "fbPostId": "122182956476990004",
+    "scheduledFor": 1796676300,
+    "title": "Bearcat game day",
+    "type": "gameday",
+    "mode": "schedule",
+    "madeAt": "2026-11-30T08:31:34.512Z"
+  },
+  "slot:2026-12-07:19:30": {
+    "scheduledFor": 1796693400,
+    "key": "engage:history:peak:2026-12-07"
+  },
+  "engage:history:peak:2026-12-07": {
+    "fbPostId": "122182956542990004",
+    "scheduledFor": 1796693400,
+    "title": "Hobart's biggest year",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-11-30T08:31:36.852Z"
   }
 }
