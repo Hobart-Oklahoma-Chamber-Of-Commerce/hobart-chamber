@@ -52,6 +52,10 @@
   .pay-first .ic{font-size:22px;line-height:1.2;}
   .pay-first b{display:block;color:var(--red);font-size:14.5px;margin-bottom:3px;}
   .pay-first p{font-size:13.5px;color:var(--dark-gray);}
+  .text-first{display:flex;gap:12px;align-items:flex-start;background:var(--slate);border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin:10px 0 8px;}
+  .text-first .ic{font-size:22px;line-height:1.2;}
+  .text-first b{display:block;color:var(--navy);font-size:14.5px;margin-bottom:3px;}
+  .text-first p{font-size:13.5px;color:var(--dark-gray);}
   .info-strip{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px;}
   .info-strip div{background:var(--slate);border:1px solid var(--border);border-radius:8px;padding:10px 12px;font-size:12.5px;color:var(--gray);}
   .info-strip b{display:block;color:var(--navy);font-size:13.5px;}
@@ -129,6 +133,14 @@
       </div>
     </div>
 
+    <div class="text-first">
+      <div class="ic">📱</div>
+      <div>
+        <b>We'll text you before Santa calls</b>
+        <p>Before the call, the Chamber will text you the number Santa will be calling from and a time window, so you'll know when to have the kids ready.</p>
+      </div>
+    </div>
+
     <div class="info-strip">
       <div><b>Call dates</b><span id="callDatesTxt"></span></div>
       <div><b>Sign up by</b><span id="deadlineTxt"></span></div>
@@ -183,6 +195,7 @@
       <h2>You're on Santa's list!</h2>
       <p>The Chamber will text or email you an invoice for <b id="doneTotal"></b>.</p>
       <p><b>Santa's call is made once payment is received.</b></p>
+      <p>Before the call, we'll text you the number Santa will call from and a time window.</p>
       <p style="margin-top:16px;"><a href="santa-calls.html" style="color:var(--navy);font-weight:600;">Sign up another family</a> · <a href="index.html" style="color:var(--navy);font-weight:600;">Back to the Chamber site</a></p>
     </div>
 
@@ -194,9 +207,9 @@
    CALL_DATES: text shown to parents, e.g. 'December 14-18, evenings'
    DEADLINE:   last day to sign up, as 'YYYY-MM-DD'. After this day the form closes.
                Leave '' to keep the form open. */
-var CALL_DATES = '';
-var DEADLINE = '';
-var DEADLINE_LABEL = '';  /* e.g. 'Friday, December 11' */
+var CALL_DATES = 'We text you a time window first';
+var DEADLINE = '2026-12-19';   /* form closes when Dec 20 begins */
+var DEADLINE_LABEL = 'Before December 20';  /* e.g. 'Friday, December 11' */
 
 var PRICE_PER_CALL = 5, FAMILY_MAX = 15, MAX_CHILDREN = 8;
 
