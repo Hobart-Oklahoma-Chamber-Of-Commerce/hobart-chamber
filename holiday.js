@@ -56,7 +56,7 @@ var HOLIDAY_MODE = 'auto';
     + '.xm-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:150;}'
 
     /* home hero: festive glow, greeting ribbon, wreath around the emblem */
-    + 'html.xmas .hero{isolation:isolate;}'
+    + 'html.xmas section.hero{isolation:isolate;}'
     + '.xm-hero-glow{position:absolute;inset:0;pointer-events:none;z-index:1;'
     +   'background:radial-gradient(ellipse 55% 60% at 0% 0%,rgba(179,18,46,.42),transparent 70%),radial-gradient(ellipse 50% 55% at 100% 100%,rgba(15,91,58,.5),transparent 70%),radial-gradient(ellipse 40% 30% at 50% 0%,rgba(218,182,94,.18),transparent 70%);}'
     + '.xm-greet{display:inline-flex;align-items:center;gap:10px;margin:0 0 20px;padding:9px 18px 9px 14px;border-radius:999px;'
@@ -161,8 +161,14 @@ var HOLIDAY_MODE = 'auto';
   }
 
   function addLights() {
-    var hosts = ['nav', 'header', '.top-bar', '.fc-top', '.sh-top'], host = null, i, el;
-    for (i = 0; i < hosts.length && !host; i++) host = doc.querySelector(hosts[i]);
+    var hosts = ['nav', 'header', '.top-bar', '.fc-top', '.sh-top'], host = null, i, el, c, cs0;
+    for (i = 0; i < hosts.length && !host; i++) {
+      c = doc.querySelector(hosts[i]);
+      if (!c) continue;
+      cs0 = getComputedStyle(c);
+      /* a bar that clips or scrolls its overflow would hide the lights, so skip it */
+      if (cs0.overflowX === 'visible' && cs0.overflowY === 'visible') host = c;
+    }
     el = doc.createElement('div');
     el.className = 'xm-lights';
     el.setAttribute('aria-hidden', 'true');
