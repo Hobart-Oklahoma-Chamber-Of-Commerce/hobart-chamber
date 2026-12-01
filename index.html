@@ -445,6 +445,23 @@
   .botw-badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold-light);border:1px solid var(--gold);padding:5px 12px;border-radius:20px;margin-bottom:18px;}
   .botw-card h3{font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:var(--white);margin-bottom:10px;line-height:1.2;}
   .botw-card p{font-size:15px;color:rgba(255,255,255,.68);line-height:1.7;}
+  .botw-inner p+p,.botw-more p{margin-top:12px;}
+  .botw-card p.botw-dek{font-family:'Playfair Display',serif;font-style:italic;font-size:17px;color:var(--gold-light);line-height:1.45;margin-bottom:16px;}
+  .botw-more{margin-top:14px;}
+  .botw-more summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--gold-light);padding:8px 0;}
+  .botw-more summary::-webkit-details-marker{display:none;}
+  .botw-more summary::after{content:'+';font-size:16px;line-height:1;transition:transform .2s;}
+  .botw-more[open] summary::after{transform:rotate(45deg);}
+  .botw-card p.botw-close{font-family:'Playfair Display',serif;font-weight:700;color:var(--white);font-size:16px;}
+  .botw-contact{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;color:rgba(255,255,255,.82);}
+  .botw-contact a{color:rgba(255,255,255,.92);text-decoration:none;font-weight:600;}
+  .botw-contact a:hover{color:var(--gold-light);}
+  .botw-emblem{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;line-height:1.2;background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.12),transparent 55%),linear-gradient(135deg,#2247bd,#0e2056);}
+  .botw-emblem .emb-inner{text-align:center;padding:28px;display:flex;flex-direction:column;align-items:center;gap:12px;}
+  .botw-emblem .emb-since{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);border:1px solid var(--gold);padding:6px 14px;border-radius:20px;}
+  .botw-emblem .emb-name{font-family:'Playfair Display',serif;font-size:clamp(30px,4.2vw,46px);font-weight:700;color:var(--white);}
+  .botw-emblem .emb-rule{width:56px;height:2px;background:var(--gold);}
+  .botw-emblem .emb-tag{font-size:13px;letter-spacing:.6px;color:rgba(255,255,255,.75);}
 
   /* ---- DIRECTORY ---- */
   .jobs-section{background:var(--white);padding:84px 60px;}
@@ -1061,8 +1078,29 @@
     <a href="#membership" class="btn-primary">Become a Member</a>
   </div>
   <div class="botw-card">
-    <div class="botw-photo"><img loading="lazy" decoding="async" src="flyers/botw-clinks.JPG" alt="Clink's — Business of the Week" onclick="openFlyer('flyers/botw-clinks.JPG')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPHWhite;"><span class="zoom-hint">🔍 Click to enlarge</span></div>
-    <div class="botw-inner"><span class="botw-badge">Latest Feature</span><h3>Clink's</h3><p>Clink's story began when Joe Clinkenbeard purchased the IGA store on January 1, 1980. For more than 36 years, Clink's has been a familiar part of life in Hobart — built on friendly faces, dedicated employees, and a genuine commitment to the community. The store's success is rooted in its people, many of whom have given decades of service. Neal, a 36-year Clink's veteran, exemplifies everything Clink's stands for. Whether it's carrying groceries to your vehicle in bad weather, tracking down a product a customer needs, or stocking sugar-free sodas so a young diabetic could feel like every other kid — Clink's has always understood that hometown business is about neighbors serving neighbors. Congratulations to Joe, Neal, and the entire Clink's team — past and present.</p></div>
+    <div class="botw-photo botw-emblem" role="img" aria-label="Great Plains Bank, serving Oklahoma since 1907">
+      <div class="emb-inner">
+        <span class="emb-since">Since 1907</span>
+        <span class="emb-name">Great Plains Bank</span>
+        <span class="emb-rule"></span>
+        <span class="emb-tag">Shop Local. Bank Local. Support Hobart.</span>
+      </div>
+    </div>
+    <div class="botw-inner"><span class="botw-badge">Week of Nov 30, 2026</span><h3>Great Plains Bank</h3>
+      <p class="botw-dek">Deep Roots, Local Relationships and a Commitment to Community</p>
+      <p>The Hobart Chamber of Commerce is proud to recognize Great Plains Bank as our Business of the Week!</p>
+      <p>With a history dating back to 1907, Great Plains Bank has been serving generations of Oklahomans since the very beginning of our state's history. Originally established as The Groves National Bank in Hollis, Oklahoma, the bank has grown tremendously while maintaining its roots in community banking and agriculture.</p>
+      <p>Here in Hobart, Great Plains Bank is led by President Keith Gray, a Hobart native who has been with the bank since 2011 and has served as our local market president since 2020. His involvement in local education, downtown development, youth athletics and civic organizations reflects the importance of investing in the community we call home.</p>
+      <details class="botw-more"><summary>Read the full feature</summary>
+        <p>For more than a century, Great Plains Bank has helped individuals, families, farmers, ranchers and business owners work toward their financial goals. From purchasing a first home to expanding a family farm or opening a small business, Great Plains Bank offers a variety of financial services to help customers through life's many milestones.</p>
+        <p>Great Plains Bank understands that agriculture and small businesses are an essential part of rural Oklahoma. Through agricultural lending, business financing, personal banking and home loans, the bank helps provide opportunities for our community to grow and prosper.</p>
+        <p>One of the wonderful things about living in a small town is having the opportunity to build relationships with the people who serve us. Having financial professionals who understand our community, our businesses and our way of life is something worth celebrating.</p>
+        <p>The Hobart Chamber of Commerce is thankful to have Great Plains Bank as a Chamber member and a part of our business community. We appreciate their commitment to serving local families, businesses and agricultural producers.</p>
+        <p>Be sure to stop by, meet their team and learn more about the many services they have to offer!</p>
+        <p class="botw-close">Shop Local. Bank Local. Support Hobart.<br>When we invest in our community, we invest in our future!</p>
+      </details>
+      <div class="botw-contact"><span>📍 429 S. Broadway, Hobart</span><a href="tel:5807262212">📞 (580) 726-2212</a><a href="https://www.gpbankok.com/hobart" target="_blank" rel="noopener">🌐 gpbankok.com ↗</a></div>
+    </div>
   </div>
 </section>
 
@@ -1072,6 +1110,13 @@
   <div class="botw-archive-title">Previous Businesses of the Week</div>
   <p class="botw-archive-sub">Every business that's been featured — a running record of the businesses that make Hobart move.</p>
   <div class="botw-archive-grid" id="botwArchiveGrid">
+    <div class="botw-archive-card" onclick="openFlyer('flyers/botw-clinks.JPG')">
+      <img class="botw-archive-thumb" loading="lazy" decoding="async" src="flyers/botw-clinks.JPG" alt="Clink's" onerror="this.classList.add('empty-thumb');this.outerHTML='<div class=\'botw-archive-thumb empty-thumb\'>🏪</div>';">
+      <div class="botw-archive-info">
+        <div class="botw-archive-name">Clink's</div>
+        <div class="botw-archive-week">Week of Sep 25, 2026</div>
+      </div>
+    </div>
     <div class="botw-archive-card">
       <img class="botw-archive-thumb" loading="lazy" decoding="async" src="flyers/botw-throgers.png" alt="TH Rogers Lumber Co." onerror="this.classList.add('empty-thumb');this.outerHTML='<div class=\'botw-archive-thumb empty-thumb\'>🏪</div>';">
       <div class="botw-archive-info">
@@ -2359,10 +2404,10 @@ function sortEventsCarousel(){
 
 /* ---- Business of the Week (managed in the admin panel) ----
    Every entry in botw_archive is a week's featured business. The newest one
-   (if it is newer than the built-in Clink's feature) becomes the featured card;
-   all the others, plus Clink's once replaced, fill Previous Businesses of the
+   (if it is newer than the built-in Great Plains Bank feature) becomes the featured card;
+   all the others, plus Great Plains Bank once replaced, fill Previous Businesses of the
    Week, newest first. With no entries, the built-in cards stay as they are. */
-var BOTW_STATIC={name:'Clink\'s', date:'2026-09-25', photo:'flyers/botw-clinks.JPG'};
+var BOTW_STATIC={name:'Great Plains Bank', date:'2026-11-30', photo:''};
 function botwDate(x){
   if(x.weekDate) return String(x.weekDate);
   var t=Date.parse(String(x.weekOf||'').replace(/^\s*week of\s*/i,''));
@@ -2396,7 +2441,7 @@ function loadBotwArchive(){
     rows.sort(function(a,b){ return a._date<b._date?1:a._date>b._date?-1:0; });
     var featured=(rows[0]._date && rows[0]._date>BOTW_STATIC.date) ? rows[0] : null;
     if(featured) showBotwFeature(featured);
-    /* everything for the archive: built-in cards + admin entries (+ Clink's once replaced) */
+    /* everything for the archive: built-in cards + admin entries (+ the built-in feature once replaced) */
     var all=[], i, cards=grid.querySelectorAll('.botw-archive-card');
     for(i=0;i<cards.length;i++){
       var nm=cards[i].querySelector('.botw-archive-name'), wk=cards[i].querySelector('.botw-archive-week'), im=cards[i].querySelector('img');
@@ -2410,7 +2455,7 @@ function loadBotwArchive(){
     for(i=0;i<all.length;i++){
       var nm=String(all[i].name||'').toLowerCase(), key=nm+'|'+all[i]._date;
       if(!nm||seen[key]) continue;
-      if(!featured && nm===BOTW_STATIC.name.toLowerCase()) continue;   /* Clink's is still the featured card */
+      if(!featured && nm===BOTW_STATIC.name.toLowerCase()) continue;   /* the built-in feature is still the featured card */
       seen[key]=1;
       html+=botwArchiveCard(all[i]);
     }
@@ -3393,7 +3438,7 @@ function paneBotw(){
     var list=rows.length?'<div class="admin-list">'+rows.map(function(r){
       return '<div class="admin-row"><div class="info"><b>'+esc(r.name||'')+(r.id===featuredId?' <span style="background:#e8f6ec;color:#1c5e33;border-radius:10px;padding:1px 8px;font-size:11px;">On the home page</span>':'')+'</b><small>'+esc(r.weekOf||botwWeekLabel(r._date))+'</small></div>'
         +'<div class="acts"><button class="btn-sm btn-red" onclick="delBotwEntry(\''+r.id+'\')">Remove</button></div></div>';
-    }).join('')+'</div>':'<div class="admin-empty" style="margin-top:0;">No weeks added yet. The home page shows Clink\'s until you publish the first one.</div>';
+    }).join('')+'</div>':'<div class="admin-empty" style="margin-top:0;">No weeks added yet. The home page shows \'+esc(BOTW_STATIC.name)+\' until you publish a newer week.</div>';
     pane.innerHTML=form+list;
   }).catch(function(){ pane.innerHTML='<div class="admin-empty">Could not load Business of the Week entries. Check your connection and try again.</div>'; });
 }
