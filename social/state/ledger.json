@@ -1133,5 +1133,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-01T16:11:02.821Z"
+  },
+  "slot:2026-12-09:07:30": {
+    "scheduledFor": 1796823000,
+    "key": "lineup:2026-12-09"
+  },
+  "lineup:2026-12-09": {
+    "fbPostId": "122183205950990004",
+    "scheduledFor": 1796823000,
+    "title": "Coming up in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-02T10:51:40.665Z"
+  },
+  "slot:2026-12-09:10:30": {
+    "scheduledFor": 1796833800,
+    "key": "member:parts-city:2026-12-09"
+  },
+  "member:parts-city:2026-12-09": {
+    "fbPostId": "122183205992990004",
+    "scheduledFor": 1796833800,
+    "title": "Parts City",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-02T10:51:43.019Z"
+  },
+  "slot:2026-12-09:14:45": {
+    "scheduledFor": 1796849100,
+    "key": "breakfast with the clauses|2026-12-19:teaser"
+  },
+  "breakfast with the clauses|2026-12-19:teaser": {
+    "fbPostId": "122183206118990004",
+    "scheduledFor": 1796849100,
+    "title": "Breakfast with the Clauses",
+    "type": "announce",
+    "mode": "schedule",
+    "madeAt": "2026-12-02T10:51:45.845Z"
+  },
+  "slot:2026-12-09:19:30": {
+    "scheduledFor": 1796866200,
+    "key": "engage:history:ragtown:2026-12-09"
+  },
+  "engage:history:ragtown:2026-12-09": {
+    "fbPostId": "122183206160990004",
+    "scheduledFor": 1796866200,
+    "title": "Ragtown",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-02T10:51:48.169Z"
   }
 }
