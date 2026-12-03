@@ -1181,5 +1181,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-02T10:51:48.169Z"
+  },
+  "slot:2026-12-10:07:30": {
+    "scheduledFor": 1796909400,
+    "key": "lineup:2026-12-10"
+  },
+  "lineup:2026-12-10": {
+    "fbPostId": "122183378810990004",
+    "scheduledFor": 1796909400,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-03T15:03:43.740Z"
+  },
+  "slot:2026-12-10:10:30": {
+    "scheduledFor": 1796920200,
+    "key": "member:pso:2026-12-10"
+  },
+  "member:pso:2026-12-10": {
+    "fbPostId": "122183378852990004",
+    "scheduledFor": 1796920200,
+    "title": "PSO",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-03T15:03:46.222Z"
+  },
+  "slot:2026-12-10:14:45": {
+    "scheduledFor": 1796935500,
+    "key": "gameday:2026-12-10"
+  },
+  "gameday:2026-12-10": {
+    "fbPostId": "122183378894990004",
+    "scheduledFor": 1796935500,
+    "title": "Bearcat game day",
+    "type": "gameday",
+    "mode": "schedule",
+    "madeAt": "2026-12-03T15:03:48.458Z"
+  },
+  "slot:2026-12-10:19:30": {
+    "scheduledFor": 1796952600,
+    "key": "engage:fun:weekend:2026-12-10"
+  },
+  "engage:fun:weekend:2026-12-10": {
+    "fbPostId": "122183378936990004",
+    "scheduledFor": 1796952600,
+    "title": "Weekend plans",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-03T15:03:50.664Z"
   }
 }
