@@ -1229,5 +1229,65 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-03T15:03:50.664Z"
+  },
+  "slot:2026-12-05:14:00": {
+    "scheduledFor": 1796500800,
+    "key": "recap:2026-12-05"
+  },
+  "recap:2026-12-05": {
+    "fbPostId": "122183539106990004",
+    "scheduledFor": 1796500800,
+    "title": "The week in Hobart",
+    "type": "recap",
+    "mode": "schedule",
+    "madeAt": "2026-12-04T20:50:28.618Z"
+  },
+  "slot:2026-12-11:07:30": {
+    "scheduledFor": 1796995800,
+    "key": "lineup:2026-12-11"
+  },
+  "lineup:2026-12-11": {
+    "fbPostId": "122183539148990004",
+    "scheduledFor": 1796995800,
+    "title": "Coming up in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-04T20:50:31.548Z"
+  },
+  "slot:2026-12-11:10:30": {
+    "scheduledFor": 1797006600,
+    "key": "member:restaurante-nuevo-le-n:2026-12-11"
+  },
+  "member:restaurante-nuevo-le-n:2026-12-11": {
+    "fbPostId": "122183539208990004",
+    "scheduledFor": 1797006600,
+    "title": "Restaurante Nuevo León",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-04T20:50:34.693Z"
+  },
+  "slot:2026-12-11:14:45": {
+    "scheduledFor": 1797021900,
+    "key": "christmas in the park|2026-12-12:reminder:2026-12-12"
+  },
+  "christmas in the park|2026-12-12:reminder:2026-12-12": {
+    "fbPostId": "122183539280990004",
+    "scheduledFor": 1797021900,
+    "title": "Christmas in the Park",
+    "type": "reminder",
+    "mode": "schedule",
+    "madeAt": "2026-12-04T20:50:38.575Z"
+  },
+  "slot:2026-12-11:19:30": {
+    "scheduledFor": 1797039000,
+    "key": "engage:weekend:2026-12-11"
+  },
+  "engage:weekend:2026-12-11": {
+    "fbPostId": "122183539328990004",
+    "scheduledFor": 1797039000,
+    "title": "Weekend plans?",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-04T20:50:41.325Z"
   }
 }
