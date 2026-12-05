@@ -1080,14 +1080,7 @@
     <a href="#membership" class="btn-primary">Become a Member</a>
   </div>
   <div class="botw-card">
-    <div class="botw-photo botw-emblem" role="img" aria-label="Great Plains Bank, serving Oklahoma since 1907">
-      <div class="emb-inner">
-        <span class="emb-since">Since 1907</span>
-        <span class="emb-name">Great Plains Bank</span>
-        <span class="emb-rule"></span>
-        <span class="emb-tag">Shop Local. Bank Local. Support Hobart.</span>
-      </div>
-    </div>
+    <div class="botw-photo"><img decoding="async" src="flyers/botw-great-plains-bank.jpg" width="1600" height="1200" alt="The Great Plains Bank team in Hobart with the Hobart Chamber of Commerce Business of the Week sign" onclick="openFlyer('flyers/botw-great-plains-bank.jpg')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPHWhite;"><span class="zoom-hint">🔍 Click to enlarge</span></div>
     <div class="botw-inner"><span class="botw-badge">Week of Nov 30, 2026</span><h3>Great Plains Bank</h3>
       <p class="botw-dek">Deep Roots, Local Relationships and a Commitment to Community</p>
       <p>The Hobart Chamber of Commerce is proud to recognize Great Plains Bank as our Business of the Week!</p>
@@ -2420,7 +2413,7 @@ function sortEventsCarousel(){
    (if it is newer than the built-in Great Plains Bank feature) becomes the featured card;
    all the others, plus Great Plains Bank once replaced, fill Previous Businesses of the
    Week, newest first. With no entries, the built-in cards stay as they are. */
-var BOTW_STATIC={name:'Great Plains Bank', date:'2026-11-30', photo:''};
+var BOTW_STATIC={name:'Great Plains Bank', date:'2026-11-30', photo:'flyers/botw-great-plains-bank.jpg'};
 function botwDate(x){
   if(x.weekDate) return String(x.weekDate);
   var t=Date.parse(String(x.weekOf||'').replace(/^\s*week of\s*/i,''));
