@@ -445,6 +445,23 @@
   .botw-badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold-light);border:1px solid var(--gold);padding:5px 12px;border-radius:20px;margin-bottom:18px;}
   .botw-card h3{font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:var(--white);margin-bottom:10px;line-height:1.2;}
   .botw-card p{font-size:15px;color:rgba(255,255,255,.68);line-height:1.7;}
+  .botw-inner p+p,.botw-more p{margin-top:12px;}
+  .botw-card p.botw-dek{font-family:'Playfair Display',serif;font-style:italic;font-size:17px;color:var(--gold-light);line-height:1.45;margin-bottom:16px;}
+  .botw-more{margin-top:14px;}
+  .botw-more summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--gold-light);padding:8px 0;}
+  .botw-more summary::-webkit-details-marker{display:none;}
+  .botw-more summary::after{content:'+';font-size:16px;line-height:1;transition:transform .2s;}
+  .botw-more[open] summary::after{transform:rotate(45deg);}
+  .botw-card p.botw-close{font-family:'Playfair Display',serif;font-weight:700;color:var(--white);font-size:16px;}
+  .botw-contact{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;color:rgba(255,255,255,.82);}
+  .botw-contact a{color:rgba(255,255,255,.92);text-decoration:none;font-weight:600;}
+  .botw-contact a:hover{color:var(--gold-light);}
+  .botw-emblem{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;line-height:1.2;background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.12),transparent 55%),linear-gradient(135deg,#2247bd,#0e2056);}
+  .botw-emblem .emb-inner{text-align:center;padding:28px;display:flex;flex-direction:column;align-items:center;gap:12px;}
+  .botw-emblem .emb-since{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);border:1px solid var(--gold);padding:6px 14px;border-radius:20px;}
+  .botw-emblem .emb-name{font-family:'Playfair Display',serif;font-size:clamp(30px,4.2vw,46px);font-weight:700;color:var(--white);}
+  .botw-emblem .emb-rule{width:56px;height:2px;background:var(--gold);}
+  .botw-emblem .emb-tag{font-size:13px;letter-spacing:.6px;color:rgba(255,255,255,.75);}
 
   /* ---- DIRECTORY ---- */
   .jobs-section{background:var(--white);padding:84px 60px;}
@@ -892,8 +909,9 @@
     <div class="event-card" data-date="2026-12-03"><div class="flyer-slot"><img loading="lazy" decoding="async" src="flyers/flyer-operation-christmas-cheer-dec3.jpg" alt="Operation Christmas Cheer, Thursday, December 3, 5:00 to 8:30 PM at the General Tommy Franks Museum, 507 S. Main, Hobart. Sip, shop, be merry: shop the museum gift shop, with wine, whiskey, hot cocoa and snacks, and prize drops throughout the evening." onclick="openFlyer('flyers/flyer-operation-christmas-cheer-dec3.jpg')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPH;"></div><div class="event-top"><div class="event-date"><span class="m">Dec</span><span class="d">3</span></div><div class="event-meta"><h4>🎖️ Operation Christmas Cheer</h4><span class="loc">📍 General Tommy Franks Museum · 507 S. Main · 5–8:30 PM</span></div></div><div class="event-body"><p><b>Sip, shop and be merry</b> at the General Tommy Franks Museum. Do your Christmas shopping in the museum gift shop with wine, whiskey, hot cocoa and snacks, plus <b>prize drops throughout the evening</b>.</p></div><div class="event-foot"><span class="event-tag">Holiday Shopping · Museum</span></div></div>
     <div class="event-card" data-date="2026-12-05"><div class="flyer-slot"><img loading="lazy" decoding="async" src="flyers/flyer-christmas-market-dec5.jpg" alt="Hobart First Saturday Market Christmas Market, Saturday, December 5, 8 AM to 2 PM at 207 W 4th St, Hobart. Confirmed vendors: Rust Dirt Co, CJ Safford Farms, Sugar Babe, Rockin Elm Ranch Mercantile, Stitch and Crumb Mercantile, Lux Aesthetics and Wellness, MTS Creations, Charred Barrel Hattery, Nail Decisions, No Strings Attached and AJ&#39;s Plushies. A few indoor vendor spots and outdoor spaces are still open, and a food truck is wanted." onclick="openFlyer('flyers/flyer-christmas-market-dec5.jpg')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPH;"></div><div class="event-top"><div class="event-date"><span class="m">Dec</span><span class="d">5</span></div><div class="event-meta"><h4>🎁 First Saturday Christmas Market</h4><span class="loc">📍 207 W. 4th St · 8 AM–2 PM · Saturday</span></div></div><div class="event-body"><p>The Hobart First Saturday Market goes Christmas: shop <b>11 local vendors</b>, including Rust Dirt Co, CJ Safford Farms, Sugar Babe, Rockin Elm Ranch Mercantile, Lux Aesthetics &amp; Wellness, Charred Barrel Hattery and AJ&#39;s Plushies. A few vendor spots are still open, and a food truck is wanted.</p></div><div class="event-foot"><span class="event-tag">Market · Shop Local · Holiday</span></div></div>
     <div class="event-card" data-date="2026-12-12"><div class="flyer-slot"><img loading="lazy" decoding="async" src="flyers/flyer-christmas-in-the-park-dec12.jpg" alt="Christmas in the Park, Saturday, December 12, 4 to 7 PM at Hunter Park, Hobart. Pictures with Santa, free bounce houses, face painting, Christmas rock hunt, food trucks, Christmas dinner raffle, Light-Up Your Ride ATV parade and Memory Trees." onclick="openFlyer('flyers/flyer-christmas-in-the-park-dec12.jpg')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPH;"></div><div class="event-top"><div class="event-date"><span class="m">Dec</span><span class="d">12</span></div><div class="event-meta"><h4>🎄 Christmas in the Park</h4><span class="loc">📍 Hunter Park · 4–7 PM · Free</span></div></div><div class="event-body"><p>Hobart Parks &amp; Recreation’s free Christmas night: <b>pictures with Santa</b>, bounce houses for kids, face painting, a Christmas rock hunt and food trucks. Christmas Dinner Raffle at 5:30 &amp; 6:30 (meals donated by Clink’s Supermarket; $1 tickets or buy 5 get 1 free). <b>Light-Up Your Ride ATV Parade</b> at 6:45 PM; line up on the south side of the park at 6:30.</p></div><div class="event-foot"><span class="event-tag">Free · Family · Holiday</span></div></div>
+    <div class="event-card" data-date="2026-12-16"><div class="flyer-slot"><img loading="lazy" decoding="async" src="flyers/flyer-cider-cookies-dec16.jpg" alt="Hot Apple Cider and Christmas Cookies with the Chamber, December 16, 3:30 to 5:30 PM. We would love to have you come by and visit with the Chamber. Come share your ideas and help us connect with our community. Everyone is invited: business owners, citizens, community groups and all. Hosted by the Hobart Chamber of Commerce." onclick="openFlyer('flyers/flyer-cider-cookies-dec16.jpg')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPH;"></div><div class="event-top"><div class="event-date"><span class="m">Dec</span><span class="d">16</span></div><div class="event-meta"><h4>☕ Hot Apple Cider &amp; Christmas Cookies with the Chamber</h4><span class="loc">📍 Hobart Chamber of Commerce · 3:30–5:30 PM · Wednesday</span></div></div><div class="event-body"><p>We would love to have you <b>come by and visit with the Chamber</b>. Come share your ideas and help us connect with our community. <b>Everyone is invited:</b> business owners, citizens, community groups and all!</p></div><div class="event-foot"><span class="event-tag">Chamber · Community · Holiday</span><a href="tel:5806820887" style="font-size:12.5px;font-weight:700;color:var(--navy);text-decoration:none;">Call the Chamber →</a></div></div>
+    <div class="event-card" data-date="2026-12-18"><div class="flyer-slot"><img loading="lazy" decoding="async" src="flyers/flyer-museum-bake-sale-dec18.jpg" alt="Kiowa County Museum Bake Sale, held at the Hobart Chamber of Commerce on Friday, December 18. Be sure to stop by and come support the Kiowa County Museum!" onclick="openFlyer('flyers/flyer-museum-bake-sale-dec18.jpg')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPH;"></div><div class="event-top"><div class="event-date"><span class="m">Dec</span><span class="d">18</span></div><div class="event-meta"><h4>🧁 Kiowa County Museum Bake Sale</h4><span class="loc">📍 Hobart Chamber of Commerce · 106 W. 4th St · About 10 AM until sold out · Friday</span></div></div><div class="event-body"><p>Holiday breads, pies, cookies and cinnamon rolls, held at the Hobart Chamber of Commerce. Starts around 10 AM and runs until the baked goods are gone, so come early. Be sure to stop by and <b>come support the Kiowa County Museum!</b></p></div><div class="event-foot"><span class="event-tag">Bake Sale · Fundraiser</span></div></div>
     <div class="event-card" data-date="2026-12-19"><div class="flyer-slot"><img loading="lazy" decoding="async" src="flyers/flyer-breakfast-clauses-dec19.jpg" alt="Breakfast with the Clauses, December 19th at 9:30 AM at the Women&#39;s Exhibit Building. Santa and Mrs. Claus will be joining us, and Mrs. Claus will be reading to us this year. Pancakes and juice included. $3 per child, $2 per adult; adults are welcome to attend. Pay at the door by cash, card or check. Hosted by the Hobart Chamber of Commerce and Kiowa County OSU Extension." onclick="openFlyer('flyers/flyer-breakfast-clauses-dec19.jpg')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPH;"></div><div class="event-top"><div class="event-date"><span class="m">Dec</span><span class="d">19</span></div><div class="event-meta"><h4>🎅 Breakfast with the Clauses</h4><span class="loc">📍 Women&#39;s Exhibit Building · 9:30 AM · Saturday</span></div></div><div class="event-body"><p><b>Santa and Mrs. Claus</b> will be joining us, and Mrs. Claus will be reading to the kids this year. Pancakes and juice included: <b>$3 per child, $2 per adult</b>. Pay at the door by cash, card or check. Hosted by the Hobart Chamber of Commerce and Kiowa County OSU Extension.</p></div><div class="event-foot"><span class="event-tag">Family · Santa · Breakfast</span><a href="tel:5806820887" style="font-size:12.5px;font-weight:700;color:var(--navy);text-decoration:none;">Call the Chamber →</a></div></div>
-    <div class="event-card" data-date="2026-12-19"><div class="flyer-slot"><img loading="lazy" decoding="async" src="flyers/flyer-museum-bake-sale-dec19.jpg" alt="Kiowa County Museum Bake Sale, held at the Hobart Chamber of Commerce on December 19. Be sure to stop by and come support the Kiowa County Museum!" onclick="openFlyer('flyers/flyer-museum-bake-sale-dec19.jpg')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPH;"></div><div class="event-top"><div class="event-date"><span class="m">Dec</span><span class="d">19</span></div><div class="event-meta"><h4>🧁 Kiowa County Museum Bake Sale</h4><span class="loc">📍 Hobart Chamber of Commerce · 106 W. 4th St · About 10 AM until sold out</span></div></div><div class="event-body"><p>Holiday breads, pies, cookies and cinnamon rolls, held at the Hobart Chamber of Commerce. Starts around 10 AM and runs until the baked goods are gone, so come early. Be sure to stop by and <b>come support the Kiowa County Museum!</b></p></div><div class="event-foot"><span class="event-tag">Bake Sale · Fundraiser</span></div></div>
     <div class="event-card" data-date="2026-12-19"><div class="flyer-slot"><img loading="lazy" decoding="async" src="flyers/flyer-mdt-christmas-dec19.jpg" alt="The Kiowa County MDT Community Christmas 2026, Saturday, December 19th at 6 PM at the Women&#39;s Exhibit Building by the fairgrounds, 302 North Lincoln, Hobart. All free: toys, hot chocolate and cookies, plus door prizes. Come out and have some family fun." onclick="openFlyer('flyers/flyer-mdt-christmas-dec19.jpg')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPH;"></div><div class="event-top"><div class="event-date"><span class="m">Dec</span><span class="d">19</span></div><div class="event-meta"><h4>🎁 Kiowa County MDT Community Christmas</h4><span class="loc">📍 Women&#39;s Exhibit Building · 302 N. Lincoln · 6 PM</span></div></div><div class="event-body"><p><b>All free:</b> toys, hot chocolate and cookies, plus door prizes. Come out to the Women&#39;s Exhibit Building by the fairgrounds and have some family fun!</p></div><div class="event-foot"><span class="event-tag">Free · Family · Holiday</span></div></div>
   </div>
 </section>
@@ -1062,8 +1080,29 @@
     <a href="#membership" class="btn-primary">Become a Member</a>
   </div>
   <div class="botw-card">
-    <div class="botw-photo"><img loading="lazy" decoding="async" src="flyers/botw-clinks.JPG" alt="Clink's — Business of the Week" onclick="openFlyer('flyers/botw-clinks.JPG')" onerror="this.parentElement.classList.add('empty');this.outerHTML=flyerPHWhite;"><span class="zoom-hint">🔍 Click to enlarge</span></div>
-    <div class="botw-inner"><span class="botw-badge">Latest Feature</span><h3>Clink's</h3><p>Clink's story began when Joe Clinkenbeard purchased the IGA store on January 1, 1980. For more than 36 years, Clink's has been a familiar part of life in Hobart — built on friendly faces, dedicated employees, and a genuine commitment to the community. The store's success is rooted in its people, many of whom have given decades of service. Neal, a 36-year Clink's veteran, exemplifies everything Clink's stands for. Whether it's carrying groceries to your vehicle in bad weather, tracking down a product a customer needs, or stocking sugar-free sodas so a young diabetic could feel like every other kid — Clink's has always understood that hometown business is about neighbors serving neighbors. Congratulations to Joe, Neal, and the entire Clink's team — past and present.</p></div>
+    <div class="botw-photo botw-emblem" role="img" aria-label="Great Plains Bank, serving Oklahoma since 1907">
+      <div class="emb-inner">
+        <span class="emb-since">Since 1907</span>
+        <span class="emb-name">Great Plains Bank</span>
+        <span class="emb-rule"></span>
+        <span class="emb-tag">Shop Local. Bank Local. Support Hobart.</span>
+      </div>
+    </div>
+    <div class="botw-inner"><span class="botw-badge">Week of Nov 30, 2026</span><h3>Great Plains Bank</h3>
+      <p class="botw-dek">Deep Roots, Local Relationships and a Commitment to Community</p>
+      <p>The Hobart Chamber of Commerce is proud to recognize Great Plains Bank as our Business of the Week!</p>
+      <p>With a history dating back to 1907, Great Plains Bank has been serving generations of Oklahomans since the very beginning of our state's history. Originally established as The Groves National Bank in Hollis, Oklahoma, the bank has grown tremendously while maintaining its roots in community banking and agriculture.</p>
+      <p>Here in Hobart, Great Plains Bank is led by President Keith Gray, a Hobart native who has been with the bank since 2011 and has served as our local market president since 2020. His involvement in local education, downtown development, youth athletics and civic organizations reflects the importance of investing in the community we call home.</p>
+      <details class="botw-more"><summary>Read the full feature</summary>
+        <p>For more than a century, Great Plains Bank has helped individuals, families, farmers, ranchers and business owners work toward their financial goals. From purchasing a first home to expanding a family farm or opening a small business, Great Plains Bank offers a variety of financial services to help customers through life's many milestones.</p>
+        <p>Great Plains Bank understands that agriculture and small businesses are an essential part of rural Oklahoma. Through agricultural lending, business financing, personal banking and home loans, the bank helps provide opportunities for our community to grow and prosper.</p>
+        <p>One of the wonderful things about living in a small town is having the opportunity to build relationships with the people who serve us. Having financial professionals who understand our community, our businesses and our way of life is something worth celebrating.</p>
+        <p>The Hobart Chamber of Commerce is thankful to have Great Plains Bank as a Chamber member and a part of our business community. We appreciate their commitment to serving local families, businesses and agricultural producers.</p>
+        <p>Be sure to stop by, meet their team and learn more about the many services they have to offer!</p>
+        <p class="botw-close">Shop Local. Bank Local. Support Hobart.<br>When we invest in our community, we invest in our future!</p>
+      </details>
+      <div class="botw-contact"><span>📍 429 S. Broadway, Hobart</span><a href="tel:5807262212">📞 (580) 726-2212</a><a href="https://www.gpbankok.com/hobart" target="_blank" rel="noopener">🌐 gpbankok.com ↗</a></div>
+    </div>
   </div>
 </section>
 
@@ -1073,6 +1112,13 @@
   <div class="botw-archive-title">Previous Businesses of the Week</div>
   <p class="botw-archive-sub">Every business that's been featured — a running record of the businesses that make Hobart move.</p>
   <div class="botw-archive-grid" id="botwArchiveGrid">
+    <div class="botw-archive-card" onclick="openFlyer('flyers/botw-clinks.JPG')">
+      <img class="botw-archive-thumb" loading="lazy" decoding="async" src="flyers/botw-clinks.JPG" alt="Clink's" onerror="this.classList.add('empty-thumb');this.outerHTML='<div class=\'botw-archive-thumb empty-thumb\'>🏪</div>';">
+      <div class="botw-archive-info">
+        <div class="botw-archive-name">Clink's</div>
+        <div class="botw-archive-week">Week of Sep 25, 2026</div>
+      </div>
+    </div>
     <div class="botw-archive-card">
       <img class="botw-archive-thumb" loading="lazy" decoding="async" src="flyers/botw-throgers.png" alt="TH Rogers Lumber Co." onerror="this.classList.add('empty-thumb');this.outerHTML='<div class=\'botw-archive-thumb empty-thumb\'>🏪</div>';">
       <div class="botw-archive-info">
@@ -1843,9 +1889,19 @@ var SEED=[
     {id:'ev-christmas-cheer-1203',title:'Operation Christmas Cheer',date:'2026-12-03',time:'5:00 – 8:30 PM',location:'General Tommy Franks Museum, 507 S. Main',description:'Sip, shop and be merry at the General Tommy Franks Museum: Christmas shopping in the museum gift shop with wine, whiskey, hot cocoa and snacks, and prize drops throughout the evening.',status:'approved',cat:'community'},
     {id:'ev-christmas-market-1205',title:'First Saturday Christmas Market',date:'2026-12-05',time:'8:00 AM – 2:00 PM',location:'207 W. 4th St · Hobart, OK',description:'The Hobart First Saturday Market goes Christmas, with 11 confirmed local vendors: Rust Dirt Co, CJ Safford Farms, Sugar Babe, Rockin Elm Ranch Mercantile, Stitch & Crumb Mercantile Ltd. Co., Lux Aesthetics & Wellness, MTS Creations, Charred Barrel Hattery, Nail Decisions, No Strings Attached and AJ\'s Plushies. A few indoor vendor spots and outdoor spaces are still open, and a food truck is wanted.',status:'approved',cat:'community'},
     {id:'ev-xmas-park-1212',title:'Christmas in the Park',date:'2026-12-12',time:'4:00 – 7:00 PM',location:'Hunter Park',description:'Free Christmas fun from Hobart Parks & Recreation: pictures with Santa, bounce houses for kids, face painting, a Christmas rock hunt and food trucks. Christmas Dinner Raffle at 5:30 and 6:30 PM, with two complete meals donated by Clink’s Supermarket ($1 tickets, or buy 5 get 1 free). Light-Up Your Ride ATV Parade at 6:45 PM; line up at 6:30 on the south side of the park. Decorate your ATV, golf cart or four-wheeler to ride along. Raffle proceeds support Hobart Parks.',status:'approved',cat:'community'},
+    {id:'ev-cider-cookies-1216',title:'Hot Apple Cider & Christmas Cookies with the Chamber',date:'2026-12-16',time:'3:30 – 5:30 PM',location:'Hobart Chamber of Commerce',description:'Come by and visit with the Chamber over hot apple cider and Christmas cookies. Share your ideas and help us connect with our community. Everyone is invited: business owners, citizens, community groups and all. Hosted by the Hobart Chamber of Commerce.',status:'approved',cat:'community'},
+    {id:'ev-bakesale-1218',title:'Kiowa County Museum Bake Sale',date:'2026-12-18',time:'About 10 AM until sold out',location:'Hobart Chamber of Commerce',description:'Bake sale hosted by the Kiowa County Museum, held at the Hobart Chamber of Commerce. Starts around 10 AM and runs until all the baked goods are sold.',status:'approved',cat:'community'},
+    {id:'ev-ornament-walmart-1205',title:'🎄 Make a Christmas Ornament',date:'2026-12-05',time:'',location:'Hobart Walmart',description:'Make a Christmas ornament at the Hobart Walmart. From the Hobart Chamber of Commerce December 2026 community calendar.',status:'approved',cat:'community'},
+    {id:'ev-board-ed-1207',title:'📚 Board of Education Meeting',date:'2026-12-07',time:'7:00 PM',location:'Administration Office',description:'Hobart Public Schools Board of Education meeting. From the Hobart Chamber of Commerce December 2026 community calendar.',status:'approved',cat:'school'},
+    {id:'ev-fccla-1209',title:'📚 FCCLA Community Service',date:'2026-12-09',time:'',location:'Woodland Gardens',description:'FCCLA community service at Woodland Gardens. From the Hobart Chamber of Commerce December 2026 community calendar.',status:'approved',cat:'school'},
+    {id:'ev-ms-dance-1211',title:'📚 Middle School Dance',date:'2026-12-11',time:'7:30 – 10:00 PM',location:'HS/MS Cafeteria',description:'Middle school dance in the HS/MS cafeteria. From the Hobart Chamber of Commerce December 2026 community calendar.',status:'approved',cat:'school'},
+    {id:'ev-choir-concert-1213',title:'🎵 HS/JH Choir Christmas Concert',date:'2026-12-13',time:'2:00 PM',location:'Hancock Event Center',description:'High school and junior high choir Christmas concert. From the Hobart Chamber of Commerce December 2026 community calendar.',status:'approved',cat:'school'},
+    {id:'ev-elem-concert-1214',title:'🎵 Elementary Christmas Concert',date:'2026-12-14',time:'6:00 PM',location:'Hancock Event Center',description:'Hobart Elementary Christmas concert. From the Hobart Chamber of Commerce December 2026 community calendar.',status:'approved',cat:'school'},
+    {id:'ev-derby-show-1216',title:'🏆 Derby Show',date:'2026-12-16',time:'',location:'Kiowa County Showbarn',description:'Derby Show at the Kiowa County Showbarn. From the Hobart Chamber of Commerce December 2026 community calendar.',status:'approved',cat:'community'},
+    {id:'ev-rise-shine-1216',title:'📚 Rise-N-Shine',date:'2026-12-16',time:'',location:'Hobart Elementary',description:'Rise-N-Shine at Hobart Elementary. From the Hobart Chamber of Commerce December 2026 community calendar.',status:'approved',cat:'school'},
+    {id:'ev-presby-eve-1224',title:'⛪ First Presbyterian Church Christmas Eve Service',date:'2026-12-24',time:'6:30 PM',location:'First Presbyterian Church',description:'Christmas Eve service at First Presbyterian Church. Everyone is welcome. From the Hobart Chamber of Commerce December 2026 community calendar.',status:'approved',cat:'community'},
     {id:'ev-breakfast-clauses-1219',title:'Breakfast with the Clauses',date:'2026-12-19',time:'9:30 AM',location:"Women's Exhibit Building (by the fairgrounds), 302 N Lincoln",description:"Breakfast with Santa and Mrs. Claus, hosted by the Hobart Chamber of Commerce at the Women's Exhibit Building by the fairgrounds. Questions? Call the Chamber at (580) 682-0887.",status:'approved',cat:'community'},
     {id:'ev-mdt-christmas-1219',title:'Kiowa County MDT Community Christmas',date:'2026-12-19',time:'6:00 PM',location:"Women's Exhibit Building (by the fairgrounds), 302 N Lincoln",description:'All free: toys, hot chocolate and cookies, plus door prizes. Come out and have some family fun!',status:'approved',cat:'community'},
-    {id:'ev-bakesale-1219',title:'Kiowa County Museum Bake Sale',date:'2026-12-19',time:'About 10 AM until sold out',location:'Hobart Chamber of Commerce',description:'Bake sale hosted by the Kiowa County Museum, held at the Hobart Chamber of Commerce. Starts around 10 AM and runs until all the baked goods are sold.',status:'approved',cat:'community'},
     {id:'ev14',title:'E-Bike Raffle Drawing — Kiowa County Museum',date:'2026-11-01',time:'Drawing: November 1, 2026',location:'Kiowa County Museum · Hobart, OK',description:'The Kiowa County Museum is raffling off a 1500-Watt, 48-Volt Vortex Mountain E-Bike Rider (C200 HIQIS) — up to 32 mph, 7-speed pedal assist, 60 miles on one charge. Tickets: $5 each or 5 for $20. You do NOT have to be present to win. Contact the Kiowa County Museum for tickets.',status:'approved',cat:'community'},
   {id:'ev15',title:'Cyndi Munson — Visit to Hobart',date:'2026-09-02',time:'4:30 – 5:30 PM',location:'Western Technology Center · Hobart, OK',description:'Cyndi Munson, Democratic Nominee for Governor of Oklahoma, will be visiting Hobart at the Western Technology Center from 4:30–5:30 PM on September 2nd, 2026.',status:'approved',cat:'community'},
   {id:'ev16',title:'Certified Nurses Aide Course — Western Technology Center',date:'2026-09-14',time:'Sept. 14 – 26',location:'Western Technology Center · Hobart Campus',description:'Western Technology Center is offering a Certified Nurses Aide (CNA) course at the Hobart Campus, September 14–26. Cost: $481. Enrollment is open — register at westtech.edu or call (580) 726-8400.',status:'approved',cat:'community',linkUrl:'https://www.westtech.edu',linkLabel:'Enroll at westtech.edu'}
@@ -2361,10 +2417,10 @@ function sortEventsCarousel(){
 
 /* ---- Business of the Week (managed in the admin panel) ----
    Every entry in botw_archive is a week's featured business. The newest one
-   (if it is newer than the built-in Clink's feature) becomes the featured card;
-   all the others, plus Clink's once replaced, fill Previous Businesses of the
+   (if it is newer than the built-in Great Plains Bank feature) becomes the featured card;
+   all the others, plus Great Plains Bank once replaced, fill Previous Businesses of the
    Week, newest first. With no entries, the built-in cards stay as they are. */
-var BOTW_STATIC={name:'Clink\'s', date:'2026-09-25', photo:'flyers/botw-clinks.JPG'};
+var BOTW_STATIC={name:'Great Plains Bank', date:'2026-11-30', photo:''};
 function botwDate(x){
   if(x.weekDate) return String(x.weekDate);
   var t=Date.parse(String(x.weekOf||'').replace(/^\s*week of\s*/i,''));
@@ -2398,7 +2454,7 @@ function loadBotwArchive(){
     rows.sort(function(a,b){ return a._date<b._date?1:a._date>b._date?-1:0; });
     var featured=(rows[0]._date && rows[0]._date>BOTW_STATIC.date) ? rows[0] : null;
     if(featured) showBotwFeature(featured);
-    /* everything for the archive: built-in cards + admin entries (+ Clink's once replaced) */
+    /* everything for the archive: built-in cards + admin entries (+ the built-in feature once replaced) */
     var all=[], i, cards=grid.querySelectorAll('.botw-archive-card');
     for(i=0;i<cards.length;i++){
       var nm=cards[i].querySelector('.botw-archive-name'), wk=cards[i].querySelector('.botw-archive-week'), im=cards[i].querySelector('img');
@@ -2412,7 +2468,7 @@ function loadBotwArchive(){
     for(i=0;i<all.length;i++){
       var nm=String(all[i].name||'').toLowerCase(), key=nm+'|'+all[i]._date;
       if(!nm||seen[key]) continue;
-      if(!featured && nm===BOTW_STATIC.name.toLowerCase()) continue;   /* Clink's is still the featured card */
+      if(!featured && nm===BOTW_STATIC.name.toLowerCase()) continue;   /* the built-in feature is still the featured card */
       seen[key]=1;
       html+=botwArchiveCard(all[i]);
     }
@@ -3395,7 +3451,7 @@ function paneBotw(){
     var list=rows.length?'<div class="admin-list">'+rows.map(function(r){
       return '<div class="admin-row"><div class="info"><b>'+esc(r.name||'')+(r.id===featuredId?' <span style="background:#e8f6ec;color:#1c5e33;border-radius:10px;padding:1px 8px;font-size:11px;">On the home page</span>':'')+'</b><small>'+esc(r.weekOf||botwWeekLabel(r._date))+'</small></div>'
         +'<div class="acts"><button class="btn-sm btn-red" onclick="delBotwEntry(\''+r.id+'\')">Remove</button></div></div>';
-    }).join('')+'</div>':'<div class="admin-empty" style="margin-top:0;">No weeks added yet. The home page shows Clink\'s until you publish the first one.</div>';
+    }).join('')+'</div>':'<div class="admin-empty" style="margin-top:0;">No weeks added yet. The home page shows \'+esc(BOTW_STATIC.name)+\' until you publish a newer week.</div>';
     pane.innerHTML=form+list;
   }).catch(function(){ pane.innerHTML='<div class="admin-empty">Could not load Business of the Week entries. Check your connection and try again.</div>'; });
 }
@@ -4357,6 +4413,68 @@ applyFlyerBackdrops();
 loadDeals();
 loadBotwArchive();
 trackView();
+</script>
+<!-- ============ SANTA CALL SIGN-UP POP-UP (home page) ============
+     Shows once per visit, a few seconds after the page loads, until the
+     sign-up deadline passes. Keep SANTA_POP_LAST in step with DEADLINE in
+     santa-calls.html. Turn it off: set SANTA_POP_ON = false, or preview
+     with ?santa=on / ?santa=off. -->
+<style>
+  #santaPop{position:fixed;inset:0;z-index:9000;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(14,32,86,.55);backdrop-filter:blur(2px);}
+  #santaPop.on{display:flex;animation:spFade .25s ease;}
+  @keyframes spFade{from{opacity:0}to{opacity:1}}
+  #santaPop .sp-card{position:relative;max-width:420px;width:100%;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:3px solid #c49a3e;font-family:inherit;}
+  #santaPop .sp-top{background:linear-gradient(135deg,#b3202c,#8f1620);color:#fff;text-align:center;padding:22px 20px 18px;}
+  #santaPop .sp-emoji{font-size:44px;line-height:1;}
+  #santaPop h3{font-size:24px;margin:8px 0 4px;color:#fff;letter-spacing:.2px;}
+  #santaPop .sp-price{display:inline-block;margin-top:6px;background:#f6edd6;color:#8f1620;font-weight:800;font-size:13.5px;padding:6px 12px;border-radius:999px;}
+  #santaPop .sp-body{padding:18px 20px 20px;}
+  #santaPop .sp-body p{font-size:14.5px;color:#2b3550;margin:0 0 12px;}
+  #santaPop .sp-pay{display:flex;gap:10px;align-items:flex-start;background:#fdf0ef;border:1px solid #f1c7c4;border-radius:10px;padding:12px 14px;margin-bottom:14px;}
+  #santaPop .sp-pay b{display:block;color:#b3202c;font-size:14px;margin-bottom:2px;}
+  #santaPop .sp-pay span{font-size:13.5px;color:#3b4560;}
+  #santaPop .sp-go{display:block;text-align:center;background:var(--navy,#1a3ea8);color:#fff;font-weight:800;font-size:15.5px;text-decoration:none;padding:13px 16px;border-radius:10px;}
+  #santaPop .sp-go:hover{background:var(--navy-hover,#2247bd);}
+  #santaPop .sp-later{display:block;margin:10px auto 0;background:none;border:0;color:#5f6c88;font-size:13.5px;font-weight:600;cursor:pointer;}
+  #santaPop .sp-x{position:absolute;top:8px;right:10px;background:rgba(255,255,255,.18);border:0;color:#fff;width:32px;height:32px;border-radius:50%;font-size:20px;line-height:32px;cursor:pointer;}
+</style>
+<div id="santaPop" role="dialog" aria-modal="true" aria-labelledby="spTitle">
+  <div class="sp-card">
+    <button class="sp-x" type="button" aria-label="Close" onclick="closeSantaPop()">&times;</button>
+    <div class="sp-top">
+      <div class="sp-emoji">🎅📞</div>
+      <h3 id="spTitle">Get a Call from Santa!</h3>
+      <div>Sign up before December 20</div>
+      <div class="sp-price">$5 per child ★ $15 max per family</div>
+    </div>
+    <div class="sp-body">
+      <p>Sign your kids up for a personal phone call from Santa Claus, hosted by the Hobart Chamber of Commerce.</p>
+      <div class="sp-pay"><div style="font-size:20px;line-height:1.2;">💳</div><div><b>Payment comes first</b><span>Santa's call is made only after payment is received. After you sign up, the Chamber will text or email you an invoice.</span></div></div>
+      <a class="sp-go" href="santa-calls.html">Sign up for a Santa call →</a>
+      <button class="sp-later" type="button" onclick="closeSantaPop()">Maybe later</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var SANTA_POP_ON = true;
+  var SANTA_POP_LAST = '2026-12-19';   /* last sign-up day; hides when Dec 20 begins */
+  var q = (location.search.match(/[?&]santa=(on|off)/)||[])[1];
+  if(q==='off') return;
+  var d=new Date(), today=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+  if(q!=='on'){
+    if(!SANTA_POP_ON || today>SANTA_POP_LAST) return;
+    try{ if(sessionStorage.getItem('santaPopSeen')) return; }catch(e){}
+  }
+  var pop=document.getElementById('santaPop');
+  window.closeSantaPop=function(){ pop.classList.remove('on'); };
+  pop.addEventListener('click',function(e){ if(e.target===pop) closeSantaPop(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeSantaPop(); });
+  setTimeout(function(){
+    pop.classList.add('on');
+    try{ sessionStorage.setItem('santaPopSeen','1'); }catch(e){}
+  }, 2500);
+})();
 </script>
 </body>
 </html>
