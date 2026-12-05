@@ -1289,5 +1289,29 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-04T20:50:41.325Z"
+  },
+  "slot:2026-12-12:07:30": {
+    "scheduledFor": 1797082200,
+    "key": "lineup:2026-12-12"
+  },
+  "lineup:2026-12-12": {
+    "fbPostId": "122183610140990004",
+    "scheduledFor": 1797082200,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-05T07:53:23.068Z"
+  },
+  "slot:2026-12-12:18:00": {
+    "scheduledFor": 1797120000,
+    "key": "hot apple cider christmas cookies with the chamber|2026-12-16:announce"
+  },
+  "hot apple cider christmas cookies with the chamber|2026-12-16:announce": {
+    "fbPostId": "122183610182990004",
+    "scheduledFor": 1797120000,
+    "title": "Hot Apple Cider & Christmas Cookies with the Chamber",
+    "type": "announce",
+    "mode": "schedule",
+    "madeAt": "2026-12-05T07:53:25.900Z"
   }
 }
