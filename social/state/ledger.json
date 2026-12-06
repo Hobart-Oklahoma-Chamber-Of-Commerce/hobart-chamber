@@ -1313,5 +1313,29 @@
     "type": "announce",
     "mode": "schedule",
     "madeAt": "2026-12-05T07:53:25.900Z"
+  },
+  "slot:2026-12-13:09:30": {
+    "scheduledFor": 1797175800,
+    "key": "week:2026-12-13"
+  },
+  "week:2026-12-13": {
+    "fbPostId": "122183732132990004",
+    "scheduledFor": 1797175800,
+    "title": "This week in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-06T07:40:08.082Z"
+  },
+  "slot:2026-12-13:15:30": {
+    "scheduledFor": 1797197400,
+    "key": "member:russ-real-estate:2026-12-13"
+  },
+  "member:russ-real-estate:2026-12-13": {
+    "fbPostId": "122183732174990004",
+    "scheduledFor": 1797197400,
+    "title": "Russ Real Estate",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-06T07:40:10.256Z"
   }
 }
