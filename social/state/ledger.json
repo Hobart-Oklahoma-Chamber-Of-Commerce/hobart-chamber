@@ -1337,5 +1337,53 @@
     "type": "member",
     "mode": "schedule",
     "madeAt": "2026-12-06T07:40:10.256Z"
+  },
+  "slot:2026-12-14:07:30": {
+    "scheduledFor": 1797255000,
+    "key": "lineup:2026-12-14"
+  },
+  "lineup:2026-12-14": {
+    "fbPostId": "122183864204990004",
+    "scheduledFor": 1797255000,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-07T08:20:51.546Z"
+  },
+  "slot:2026-12-14:10:30": {
+    "scheduledFor": 1797265800,
+    "key": "member:rust-dirt-co-:2026-12-14"
+  },
+  "member:rust-dirt-co-:2026-12-14": {
+    "fbPostId": "122183864258990004",
+    "scheduledFor": 1797265800,
+    "title": "Rust Dirt Co.",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-07T08:20:54.270Z"
+  },
+  "slot:2026-12-14:14:45": {
+    "scheduledFor": 1797281100,
+    "key": "derby show|2026-12-16:announce"
+  },
+  "derby show|2026-12-16:announce": {
+    "fbPostId": "122183864306990004",
+    "scheduledFor": 1797281100,
+    "title": "Derby Show",
+    "type": "announce",
+    "mode": "schedule",
+    "madeAt": "2026-12-07T08:20:56.751Z"
+  },
+  "slot:2026-12-14:19:30": {
+    "scheduledFor": 1797298200,
+    "key": "engage:history:register:2026-12-14"
+  },
+  "engage:history:register:2026-12-14": {
+    "fbPostId": "122183864354990004",
+    "scheduledFor": 1797298200,
+    "title": "Historic Hobart",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-07T08:20:59.363Z"
   }
 }
