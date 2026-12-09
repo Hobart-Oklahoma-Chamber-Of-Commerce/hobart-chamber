@@ -1433,5 +1433,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-08T10:58:45.152Z"
+  },
+  "slot:2026-12-16:07:30": {
+    "scheduledFor": 1797427800,
+    "key": "lineup:2026-12-16"
+  },
+  "lineup:2026-12-16": {
+    "fbPostId": "122184123356990004",
+    "scheduledFor": 1797427800,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-09T11:31:59.491Z"
+  },
+  "slot:2026-12-16:10:30": {
+    "scheduledFor": 1797438600,
+    "key": "member:searchlight-center-inc-:2026-12-16"
+  },
+  "member:searchlight-center-inc-:2026-12-16": {
+    "fbPostId": "122184123398990004",
+    "scheduledFor": 1797438600,
+    "title": "Searchlight Center Inc.",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-09T11:32:02.317Z"
+  },
+  "slot:2026-12-16:14:45": {
+    "scheduledFor": 1797453900,
+    "key": "hot apple cider christmas cookies with the chamber|2026-12-16:reminder:2026-12-16"
+  },
+  "hot apple cider christmas cookies with the chamber|2026-12-16:reminder:2026-12-16": {
+    "fbPostId": "122184123446990004",
+    "scheduledFor": 1797453900,
+    "title": "Hot Apple Cider & Christmas Cookies with the Chamber",
+    "type": "reminder",
+    "mode": "schedule",
+    "madeAt": "2026-12-09T11:32:06.138Z"
+  },
+  "slot:2026-12-16:19:30": {
+    "scheduledFor": 1797471000,
+    "key": "engage:history:statehood:2026-12-16"
+  },
+  "engage:history:statehood:2026-12-16": {
+    "fbPostId": "122184123488990004",
+    "scheduledFor": 1797471000,
+    "title": "Hobart at statehood",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-09T11:32:08.784Z"
   }
 }
