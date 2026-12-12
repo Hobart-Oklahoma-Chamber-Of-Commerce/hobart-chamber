@@ -1589,5 +1589,29 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-11T15:14:01.375Z"
+  },
+  "slot:2026-12-19:07:30": {
+    "scheduledFor": 1797687000,
+    "key": "lineup:2026-12-19"
+  },
+  "lineup:2026-12-19": {
+    "fbPostId": "122184513404990004",
+    "scheduledFor": 1797687000,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-12T14:52:20.142Z"
+  },
+  "slot:2026-12-19:18:00": {
+    "scheduledFor": 1797724800,
+    "key": "kiowa county mdt community christmas|2026-12-19:reminder:2026-12-19"
+  },
+  "kiowa county mdt community christmas|2026-12-19:reminder:2026-12-19": {
+    "fbPostId": "122184513446990004",
+    "scheduledFor": 1797724800,
+    "title": "Kiowa County MDT Community Christmas",
+    "type": "reminder",
+    "mode": "schedule",
+    "madeAt": "2026-12-12T14:52:23.010Z"
   }
 }
