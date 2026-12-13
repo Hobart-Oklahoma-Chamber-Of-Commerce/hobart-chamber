@@ -1613,5 +1613,29 @@
     "type": "reminder",
     "mode": "schedule",
     "madeAt": "2026-12-12T14:52:23.010Z"
+  },
+  "slot:2026-12-20:09:30": {
+    "scheduledFor": 1797780600,
+    "key": "week:2026-12-20"
+  },
+  "week:2026-12-20": {
+    "fbPostId": "122184626930990004",
+    "scheduledFor": 1797780600,
+    "title": "This week in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-13T13:31:12.486Z"
+  },
+  "slot:2026-12-20:15:30": {
+    "scheduledFor": 1797802200,
+    "key": "member:a-b-3d-printing:2026-12-20"
+  },
+  "member:a-b-3d-printing:2026-12-20": {
+    "fbPostId": "122184626972990004",
+    "scheduledFor": 1797802200,
+    "title": "A-B 3D Printing",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-13T13:31:15.147Z"
   }
 }
