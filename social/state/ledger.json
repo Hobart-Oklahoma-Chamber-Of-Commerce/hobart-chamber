@@ -1637,5 +1637,53 @@
     "type": "member",
     "mode": "schedule",
     "madeAt": "2026-12-13T13:31:15.147Z"
+  },
+  "slot:2026-12-21:07:30": {
+    "scheduledFor": 1797859800,
+    "key": "lineup:2026-12-21"
+  },
+  "lineup:2026-12-21": {
+    "fbPostId": "122184759752990004",
+    "scheduledFor": 1797859800,
+    "title": "Coming up in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-14T14:15:39.244Z"
+  },
+  "slot:2026-12-21:10:30": {
+    "scheduledFor": 1797870600,
+    "key": "member:th-rogers:2026-12-21"
+  },
+  "member:th-rogers:2026-12-21": {
+    "fbPostId": "122184759794990004",
+    "scheduledFor": 1797870600,
+    "title": "TH Rogers",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-14T14:15:41.679Z"
+  },
+  "slot:2026-12-21:14:45": {
+    "scheduledFor": 1797885900,
+    "key": "hobart food pantry|2026-12-22:announce"
+  },
+  "hobart food pantry|2026-12-22:announce": {
+    "fbPostId": "122184759842990004",
+    "scheduledFor": 1797885900,
+    "title": "Hobart Food Pantry",
+    "type": "announce",
+    "mode": "schedule",
+    "madeAt": "2026-12-14T14:15:44.065Z"
+  },
+  "slot:2026-12-21:19:30": {
+    "scheduledFor": 1797903000,
+    "key": "engage:history:1903:2026-12-21"
+  },
+  "engage:history:1903:2026-12-21": {
+    "fbPostId": "122184759884990004",
+    "scheduledFor": 1797903000,
+    "title": "Hobart by 1903",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-14T14:15:46.626Z"
   }
 }
