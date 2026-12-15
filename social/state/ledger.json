@@ -1685,5 +1685,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-14T14:15:46.626Z"
+  },
+  "slot:2026-12-22:07:30": {
+    "scheduledFor": 1797946200,
+    "key": "lineup:2026-12-22"
+  },
+  "lineup:2026-12-22": {
+    "fbPostId": "122184852098990004",
+    "scheduledFor": 1797946200,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-15T10:04:42.173Z"
+  },
+  "slot:2026-12-22:10:30": {
+    "scheduledFor": 1797957000,
+    "key": "member:vintage-rose-boutique:2026-12-22"
+  },
+  "member:vintage-rose-boutique:2026-12-22": {
+    "fbPostId": "122184852140990004",
+    "scheduledFor": 1797957000,
+    "title": "Vintage Rose Boutique",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-15T10:04:44.426Z"
+  },
+  "slot:2026-12-22:14:45": {
+    "scheduledFor": 1797972300,
+    "key": "hobart food pantry|2026-12-22:reminder:2026-12-22"
+  },
+  "hobart food pantry|2026-12-22:reminder:2026-12-22": {
+    "fbPostId": "122184852182990004",
+    "scheduledFor": 1797972300,
+    "title": "Hobart Food Pantry",
+    "type": "reminder",
+    "mode": "schedule",
+    "madeAt": "2026-12-15T10:04:46.957Z"
+  },
+  "slot:2026-12-22:19:30": {
+    "scheduledFor": 1797989400,
+    "key": "engage:fun:neighbor:2026-12-22"
+  },
+  "engage:fun:neighbor:2026-12-22": {
+    "fbPostId": "122184852224990004",
+    "scheduledFor": 1797989400,
+    "title": "Neighbor appreciation",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-15T10:04:49.314Z"
   }
 }
