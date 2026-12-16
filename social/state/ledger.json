@@ -1733,5 +1733,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-15T10:04:49.314Z"
+  },
+  "slot:2026-12-23:07:30": {
+    "scheduledFor": 1798032600,
+    "key": "lineup:2026-12-23"
+  },
+  "lineup:2026-12-23": {
+    "fbPostId": "122184972440990004",
+    "scheduledFor": 1798032600,
+    "title": "Coming up in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-16T11:47:17.501Z"
+  },
+  "slot:2026-12-23:10:30": {
+    "scheduledFor": 1798043400,
+    "key": "member:walmart:2026-12-23"
+  },
+  "member:walmart:2026-12-23": {
+    "fbPostId": "122184972482990004",
+    "scheduledFor": 1798043400,
+    "title": "Walmart",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-16T11:47:19.507Z"
+  },
+  "slot:2026-12-23:14:45": {
+    "scheduledFor": 1798058700,
+    "key": "first presbyterian church christmas eve service|2026-12-24:announce"
+  },
+  "first presbyterian church christmas eve service|2026-12-24:announce": {
+    "fbPostId": "122184972524990004",
+    "scheduledFor": 1798058700,
+    "title": "First Presbyterian Church Christmas Eve Service",
+    "type": "announce",
+    "mode": "schedule",
+    "madeAt": "2026-12-16T11:47:21.409Z"
+  },
+  "slot:2026-12-23:19:30": {
+    "scheduledFor": 1798075800,
+    "key": "engage:history:depot:2026-12-23"
+  },
+  "engage:history:depot:2026-12-23": {
+    "fbPostId": "122184972566990004",
+    "scheduledFor": 1798075800,
+    "title": "A railroad landmark",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-16T11:47:23.087Z"
   }
 }
