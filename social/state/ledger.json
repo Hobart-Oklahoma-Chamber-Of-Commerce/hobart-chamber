@@ -1829,5 +1829,65 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-17T17:55:36.075Z"
+  },
+  "slot:2026-12-19:14:00": {
+    "scheduledFor": 1797710400,
+    "key": "recap:2026-12-19"
+  },
+  "recap:2026-12-19": {
+    "fbPostId": "122185226768990004",
+    "scheduledFor": 1797710400,
+    "title": "The week in Hobart",
+    "type": "recap",
+    "mode": "schedule",
+    "madeAt": "2026-12-18T17:43:22.523Z"
+  },
+  "slot:2026-12-25:07:30": {
+    "scheduledFor": 1798205400,
+    "key": "evergreen:2026-12-25:07:30"
+  },
+  "evergreen:2026-12-25:07:30": {
+    "fbPostId": "122185226810990004",
+    "scheduledFor": 1798205400,
+    "title": "Join the Chamber",
+    "type": "evergreen",
+    "mode": "schedule",
+    "madeAt": "2026-12-18T17:43:25.464Z"
+  },
+  "slot:2026-12-25:10:30": {
+    "scheduledFor": 1798216200,
+    "key": "member:western-technology-center:2026-12-25"
+  },
+  "member:western-technology-center:2026-12-25": {
+    "fbPostId": "122185226852990004",
+    "scheduledFor": 1798216200,
+    "title": "Western Technology Center",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-18T17:43:28.790Z"
+  },
+  "slot:2026-12-25:14:45": {
+    "scheduledFor": 1798231500,
+    "key": "hobart first saturday market|2027-01-02:teaser"
+  },
+  "hobart first saturday market|2027-01-02:teaser": {
+    "fbPostId": "122185226894990004",
+    "scheduledFor": 1798231500,
+    "title": "Hobart First Saturday Market",
+    "type": "announce",
+    "mode": "schedule",
+    "madeAt": "2026-12-18T17:43:31.814Z"
+  },
+  "slot:2026-12-25:19:30": {
+    "scheduledFor": 1798248600,
+    "key": "engage:weekend:2026-12-25"
+  },
+  "engage:weekend:2026-12-25": {
+    "fbPostId": "122185226936990004",
+    "scheduledFor": 1798248600,
+    "title": "Weekend plans?",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-18T17:43:34.747Z"
   }
 }
