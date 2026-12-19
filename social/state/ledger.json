@@ -1889,5 +1889,29 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-18T17:43:34.747Z"
+  },
+  "slot:2026-12-26:07:30": {
+    "scheduledFor": 1798291800,
+    "key": "lineup:2026-12-26"
+  },
+  "lineup:2026-12-26": {
+    "fbPostId": "122185341974990004",
+    "scheduledFor": 1798291800,
+    "title": "Coming up in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-19T17:03:37.598Z"
+  },
+  "slot:2026-12-26:18:00": {
+    "scheduledFor": 1798329600,
+    "key": "hobart first saturday market|2027-01-02:announce"
+  },
+  "hobart first saturday market|2027-01-02:announce": {
+    "fbPostId": "122185342016990004",
+    "scheduledFor": 1798329600,
+    "title": "Hobart First Saturday Market",
+    "type": "announce",
+    "mode": "schedule",
+    "madeAt": "2026-12-19T17:03:40.140Z"
   }
 }
