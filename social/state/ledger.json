@@ -1913,5 +1913,29 @@
     "type": "announce",
     "mode": "schedule",
     "madeAt": "2026-12-19T17:03:40.140Z"
+  },
+  "slot:2026-12-27:09:30": {
+    "scheduledFor": 1798385400,
+    "key": "week:2026-12-27"
+  },
+  "week:2026-12-27": {
+    "fbPostId": "122185459892990004",
+    "scheduledFor": 1798385400,
+    "title": "This week in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-20T17:21:06.761Z"
+  },
+  "slot:2026-12-27:15:30": {
+    "scheduledFor": 1798407000,
+    "key": "member:willie-mae-s-southern-soul-food-truck:2026-12-27"
+  },
+  "member:willie-mae-s-southern-soul-food-truck:2026-12-27": {
+    "fbPostId": "122185459934990004",
+    "scheduledFor": 1798407000,
+    "title": "Willie Mae's Southern Soul Food Truck",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-20T17:21:09.676Z"
   }
 }
