@@ -1937,5 +1937,53 @@
     "type": "member",
     "mode": "schedule",
     "madeAt": "2026-12-20T17:21:09.676Z"
+  },
+  "slot:2026-12-28:07:30": {
+    "scheduledFor": 1798464600,
+    "key": "lineup:2026-12-28"
+  },
+  "lineup:2026-12-28": {
+    "fbPostId": "122185588058990004",
+    "scheduledFor": 1798464600,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-21T21:03:27.679Z"
+  },
+  "slot:2026-12-28:10:30": {
+    "scheduledFor": 1798475400,
+    "key": "member:wilmes-chevrolet-gmc:2026-12-28"
+  },
+  "member:wilmes-chevrolet-gmc:2026-12-28": {
+    "fbPostId": "122185588100990004",
+    "scheduledFor": 1798475400,
+    "title": "Wilmes Chevrolet GMC",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-21T21:03:30.187Z"
+  },
+  "slot:2026-12-28:14:45": {
+    "scheduledFor": 1798490700,
+    "key": "gameday:2026-12-28"
+  },
+  "gameday:2026-12-28": {
+    "fbPostId": "122185588142990004",
+    "scheduledFor": 1798490700,
+    "title": "Bearcat game day",
+    "type": "gameday",
+    "mode": "schedule",
+    "madeAt": "2026-12-21T21:03:32.696Z"
+  },
+  "slot:2026-12-28:19:30": {
+    "scheduledFor": 1798507800,
+    "key": "engage:history:first-sale:2026-12-28"
+  },
+  "engage:history:first-sale:2026-12-28": {
+    "fbPostId": "122185588184990004",
+    "scheduledFor": 1798507800,
+    "title": "A town in five days",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-21T21:03:35.087Z"
   }
 }
