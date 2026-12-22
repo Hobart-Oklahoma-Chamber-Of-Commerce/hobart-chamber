@@ -1985,5 +1985,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-21T21:03:35.087Z"
+  },
+  "slot:2026-12-29:07:30": {
+    "scheduledFor": 1798551000,
+    "key": "lineup:2026-12-29"
+  },
+  "lineup:2026-12-29": {
+    "fbPostId": "122185637252990004",
+    "scheduledFor": 1798551000,
+    "title": "Coming up in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-22T06:47:36.648Z"
+  },
+  "slot:2026-12-29:10:30": {
+    "scheduledFor": 1798561800,
+    "key": "member:woodland-gardens:2026-12-29"
+  },
+  "member:woodland-gardens:2026-12-29": {
+    "fbPostId": "122185637300990004",
+    "scheduledFor": 1798561800,
+    "title": "Woodland Gardens",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-22T06:47:39.385Z"
+  },
+  "slot:2026-12-29:14:45": {
+    "scheduledFor": 1798577100,
+    "key": "evergreen:2026-12-29:14:45"
+  },
+  "evergreen:2026-12-29:14:45": {
+    "fbPostId": "122185637342990004",
+    "scheduledFor": 1798577100,
+    "title": "Where should we eat?",
+    "type": "evergreen",
+    "mode": "schedule",
+    "madeAt": "2026-12-22T06:47:41.932Z"
+  },
+  "slot:2026-12-29:19:30": {
+    "scheduledFor": 1798594200,
+    "key": "engage:fun:shop-local:2026-12-29"
+  },
+  "engage:fun:shop-local:2026-12-29": {
+    "fbPostId": "122185637390990004",
+    "scheduledFor": 1798594200,
+    "title": "Shop local",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-22T06:47:44.649Z"
   }
 }
