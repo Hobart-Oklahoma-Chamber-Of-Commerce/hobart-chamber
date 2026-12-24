@@ -2081,5 +2081,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-23T06:06:55.616Z"
+  },
+  "slot:2026-12-31:07:30": {
+    "scheduledFor": 1798723800,
+    "key": "lineup:2026-12-31"
+  },
+  "lineup:2026-12-31": {
+    "fbPostId": "122185976588990004",
+    "scheduledFor": 1798723800,
+    "title": "Coming up in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-24T06:12:15.183Z"
+  },
+  "slot:2026-12-31:10:30": {
+    "scheduledFor": 1798734600,
+    "key": "member:bancfirst:2026-12-31"
+  },
+  "member:bancfirst:2026-12-31": {
+    "fbPostId": "122185976630990004",
+    "scheduledFor": 1798734600,
+    "title": "BancFirst",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-24T06:12:17.309Z"
+  },
+  "slot:2026-12-31:14:45": {
+    "scheduledFor": 1798749900,
+    "key": "evergreen:2026-12-31:14:45"
+  },
+  "evergreen:2026-12-31:14:45": {
+    "fbPostId": "122185976672990004",
+    "scheduledFor": 1798749900,
+    "title": "Got an event?",
+    "type": "evergreen",
+    "mode": "schedule",
+    "madeAt": "2026-12-24T06:12:19.369Z"
+  },
+  "slot:2026-12-31:19:30": {
+    "scheduledFor": 1798767000,
+    "key": "engage:fun:small-town:2026-12-31"
+  },
+  "engage:fun:small-town:2026-12-31": {
+    "fbPostId": "122185976714990004",
+    "scheduledFor": 1798767000,
+    "title": "Small town, big heart",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-24T06:12:21.720Z"
   }
 }
