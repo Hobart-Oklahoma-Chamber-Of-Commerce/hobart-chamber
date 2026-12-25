@@ -2129,5 +2129,65 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-24T06:12:21.720Z"
+  },
+  "slot:2026-12-26:14:00": {
+    "scheduledFor": 1798315200,
+    "key": "recap:2026-12-26"
+  },
+  "recap:2026-12-26": {
+    "fbPostId": "122186080358990004",
+    "scheduledFor": 1798315200,
+    "title": "The week in Hobart",
+    "type": "recap",
+    "mode": "schedule",
+    "madeAt": "2026-12-25T06:09:16.868Z"
+  },
+  "slot:2027-01-01:07:30": {
+    "scheduledFor": 1798810200,
+    "key": "lineup:2027-01-01"
+  },
+  "lineup:2027-01-01": {
+    "fbPostId": "122186080400990004",
+    "scheduledFor": 1798810200,
+    "title": "Coming up in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-25T06:09:19.061Z"
+  },
+  "slot:2027-01-01:10:30": {
+    "scheduledFor": 1798821000,
+    "key": "member:clink-s-supermarket:2027-01-01"
+  },
+  "member:clink-s-supermarket:2027-01-01": {
+    "fbPostId": "122186080442990004",
+    "scheduledFor": 1798821000,
+    "title": "Clink's Supermarket",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-25T06:09:21.066Z"
+  },
+  "slot:2027-01-01:14:45": {
+    "scheduledFor": 1798836300,
+    "key": "hobart first saturday market|2027-01-02:reminder:2027-01-02"
+  },
+  "hobart first saturday market|2027-01-02:reminder:2027-01-02": {
+    "fbPostId": "122186080484990004",
+    "scheduledFor": 1798836300,
+    "title": "Hobart First Saturday Market",
+    "type": "reminder",
+    "mode": "schedule",
+    "madeAt": "2026-12-25T06:09:24.167Z"
+  },
+  "slot:2027-01-01:19:30": {
+    "scheduledFor": 1798853400,
+    "key": "engage:weekend:2027-01-01"
+  },
+  "engage:weekend:2027-01-01": {
+    "fbPostId": "122186080580990004",
+    "scheduledFor": 1798853400,
+    "title": "Weekend plans?",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-25T06:09:26.765Z"
   }
 }
