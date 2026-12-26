@@ -2189,5 +2189,29 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-25T06:09:26.765Z"
+  },
+  "slot:2027-01-02:07:30": {
+    "scheduledFor": 1798896600,
+    "key": "lineup:2027-01-02"
+  },
+  "lineup:2027-01-02": {
+    "fbPostId": "122186348204990004",
+    "scheduledFor": 1798896600,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-26T17:40:24.799Z"
+  },
+  "slot:2027-01-02:18:00": {
+    "scheduledFor": 1798934400,
+    "key": "gameday:2027-01-02"
+  },
+  "gameday:2027-01-02": {
+    "fbPostId": "122186348246990004",
+    "scheduledFor": 1798934400,
+    "title": "Bearcat game day",
+    "type": "gameday",
+    "mode": "schedule",
+    "madeAt": "2026-12-26T17:40:27.325Z"
   }
 }
