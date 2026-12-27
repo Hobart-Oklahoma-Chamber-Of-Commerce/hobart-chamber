@@ -2213,5 +2213,29 @@
     "type": "gameday",
     "mode": "schedule",
     "madeAt": "2026-12-26T17:40:27.325Z"
+  },
+  "slot:2027-01-03:09:30": {
+    "scheduledFor": 1798990200,
+    "key": "week:2027-01-03"
+  },
+  "week:2027-01-03": {
+    "fbPostId": "122186494964990004",
+    "scheduledFor": 1798990200,
+    "title": "This week in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-27T18:03:54.110Z"
+  },
+  "slot:2027-01-03:15:30": {
+    "scheduledFor": 1799011800,
+    "key": "member:community-action-development-corporation:2027-01-03"
+  },
+  "member:community-action-development-corporation:2027-01-03": {
+    "fbPostId": "122186495006990004",
+    "scheduledFor": 1799011800,
+    "title": "Community Action Development Corporation",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-27T18:03:56.745Z"
   }
 }
