@@ -2237,5 +2237,53 @@
     "type": "member",
     "mode": "schedule",
     "madeAt": "2026-12-27T18:03:56.745Z"
+  },
+  "slot:2027-01-04:07:30": {
+    "scheduledFor": 1799069400,
+    "key": "evergreen:2027-01-04:07:30"
+  },
+  "evergreen:2027-01-04:07:30": {
+    "fbPostId": "122186557712990004",
+    "scheduledFor": 1799069400,
+    "title": "Meet our members",
+    "type": "evergreen",
+    "mode": "schedule",
+    "madeAt": "2026-12-28T06:44:37.773Z"
+  },
+  "slot:2027-01-04:10:30": {
+    "scheduledFor": 1799080200,
+    "key": "member:edward-jones:2027-01-04"
+  },
+  "member:edward-jones:2027-01-04": {
+    "fbPostId": "122186557754990004",
+    "scheduledFor": 1799080200,
+    "title": "Edward Jones",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-28T06:44:39.850Z"
+  },
+  "slot:2027-01-04:14:45": {
+    "scheduledFor": 1799095500,
+    "key": "evergreen:2027-01-04:14:45"
+  },
+  "evergreen:2027-01-04:14:45": {
+    "fbPostId": "122186557796990004",
+    "scheduledFor": 1799095500,
+    "title": "Got an event?",
+    "type": "evergreen",
+    "mode": "schedule",
+    "madeAt": "2026-12-28T06:44:42.116Z"
+  },
+  "slot:2027-01-04:19:30": {
+    "scheduledFor": 1799112600,
+    "key": "engage:history:land-lottery:2027-01-04"
+  },
+  "engage:history:land-lottery:2027-01-04": {
+    "fbPostId": "122186557838990004",
+    "scheduledFor": 1799112600,
+    "title": "13,000 people, one land lottery",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-28T06:44:44.229Z"
   }
 }
