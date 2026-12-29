@@ -2285,5 +2285,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-28T06:44:44.229Z"
+  },
+  "slot:2027-01-05:07:30": {
+    "scheduledFor": 1799155800,
+    "key": "lineup:2027-01-05"
+  },
+  "lineup:2027-01-05": {
+    "fbPostId": "122186677754990004",
+    "scheduledFor": 1799155800,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-29T07:14:14.392Z"
+  },
+  "slot:2027-01-05:10:30": {
+    "scheduledFor": 1799166600,
+    "key": "member:elkview-general-hospital:2027-01-05"
+  },
+  "member:elkview-general-hospital:2027-01-05": {
+    "fbPostId": "122186677796990004",
+    "scheduledFor": 1799166600,
+    "title": "Elkview General Hospital",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-29T07:14:16.252Z"
+  },
+  "slot:2027-01-05:14:45": {
+    "scheduledFor": 1799181900,
+    "key": "gameday:2027-01-05"
+  },
+  "gameday:2027-01-05": {
+    "fbPostId": "122186677844990004",
+    "scheduledFor": 1799181900,
+    "title": "Bearcat game day",
+    "type": "gameday",
+    "mode": "schedule",
+    "madeAt": "2026-12-29T07:14:18.131Z"
+  },
+  "slot:2027-01-05:19:30": {
+    "scheduledFor": 1799199000,
+    "key": "engage:fun:tradition:2027-01-05"
+  },
+  "engage:fun:tradition:2027-01-05": {
+    "fbPostId": "122186677886990004",
+    "scheduledFor": 1799199000,
+    "title": "Hobart traditions",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-29T07:14:20.023Z"
   }
 }
