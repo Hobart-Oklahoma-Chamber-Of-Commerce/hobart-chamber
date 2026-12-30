@@ -2333,5 +2333,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-29T07:14:20.023Z"
+  },
+  "slot:2027-01-06:07:30": {
+    "scheduledFor": 1799242200,
+    "key": "evergreen:2027-01-06:07:30"
+  },
+  "evergreen:2027-01-06:07:30": {
+    "fbPostId": "122186830202990004",
+    "scheduledFor": 1799242200,
+    "title": "Join the Chamber",
+    "type": "evergreen",
+    "mode": "schedule",
+    "madeAt": "2026-12-30T06:37:01.880Z"
+  },
+  "slot:2027-01-06:10:30": {
+    "scheduledFor": 1799253000,
+    "key": "member:frazer-bank:2027-01-06"
+  },
+  "member:frazer-bank:2027-01-06": {
+    "fbPostId": "122186830256990004",
+    "scheduledFor": 1799253000,
+    "title": "Frazer Bank",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-30T06:37:04.281Z"
+  },
+  "slot:2027-01-06:14:45": {
+    "scheduledFor": 1799268300,
+    "key": "evergreen:2027-01-06:14:45"
+  },
+  "evergreen:2027-01-06:14:45": {
+    "fbPostId": "122186830298990004",
+    "scheduledFor": 1799268300,
+    "title": "Where should we eat?",
+    "type": "evergreen",
+    "mode": "schedule",
+    "madeAt": "2026-12-30T06:37:06.861Z"
+  },
+  "slot:2027-01-06:19:30": {
+    "scheduledFor": 1799285400,
+    "key": "engage:history:namesake:2027-01-06"
+  },
+  "engage:history:namesake:2027-01-06": {
+    "fbPostId": "122186830346990004",
+    "scheduledFor": 1799285400,
+    "title": "Who is Hobart named for?",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-30T06:37:09.239Z"
   }
 }
