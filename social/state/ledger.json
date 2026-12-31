@@ -2381,5 +2381,53 @@
     "type": "engage",
     "mode": "schedule",
     "madeAt": "2026-12-30T06:37:09.239Z"
+  },
+  "slot:2027-01-07:07:30": {
+    "scheduledFor": 1799328600,
+    "key": "lineup:2027-01-07"
+  },
+  "lineup:2027-01-07": {
+    "fbPostId": "122186944904990004",
+    "scheduledFor": 1799328600,
+    "title": "Today in Hobart",
+    "type": "lineup",
+    "mode": "schedule",
+    "madeAt": "2026-12-31T06:31:05.062Z"
+  },
+  "slot:2027-01-07:10:30": {
+    "scheduledFor": 1799339400,
+    "key": "member:frisco-creek-bbq:2027-01-07"
+  },
+  "member:frisco-creek-bbq:2027-01-07": {
+    "fbPostId": "122186944946990004",
+    "scheduledFor": 1799339400,
+    "title": "Frisco Creek BBQ",
+    "type": "member",
+    "mode": "schedule",
+    "madeAt": "2026-12-31T06:31:07.804Z"
+  },
+  "slot:2027-01-07:14:45": {
+    "scheduledFor": 1799354700,
+    "key": "gameday:2027-01-07"
+  },
+  "gameday:2027-01-07": {
+    "fbPostId": "122186944994990004",
+    "scheduledFor": 1799354700,
+    "title": "Bearcat game day",
+    "type": "gameday",
+    "mode": "schedule",
+    "madeAt": "2026-12-31T06:31:10.497Z"
+  },
+  "slot:2027-01-07:19:30": {
+    "scheduledFor": 1799371800,
+    "key": "engage:fun:weekend:2027-01-07"
+  },
+  "engage:fun:weekend:2027-01-07": {
+    "fbPostId": "122186945036990004",
+    "scheduledFor": 1799371800,
+    "title": "Weekend plans",
+    "type": "engage",
+    "mode": "schedule",
+    "madeAt": "2026-12-31T06:31:13.281Z"
   }
 }
